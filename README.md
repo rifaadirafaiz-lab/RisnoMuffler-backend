@@ -1,10 +1,5 @@
 # Risno Muffler - Backend (Spring Boot, Modular Monolith)
 
-## Menjalankan
-1. Nyalakan MySQL.
-2. Buat `application-local.properties` di folder ini: `spring.datasource.password=PASSWORD_MYSQL_KAMU`
-3. `mvn spring-boot:run` (atau Run `BackendApplication` di IDE), lalu buka http://localhost:8080/api/products
-
 ## Endpoint
 | Method | URL | Keterangan |
 |---|---|---|
